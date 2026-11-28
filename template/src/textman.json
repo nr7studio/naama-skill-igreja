@@ -1,0 +1,416 @@
+{
+ "p1t": {
+  "words": [
+   {
+    "id": "p1t_0",
+    "text": "ROGO-TE",
+    "w": 539.25,
+    "h": 211,
+    "iw": 430.765625,
+    "ih": 91,
+    "x": -436.5703125,
+    "y": 0,
+    "defocus": false,
+    "hero": false,
+    "impact": false,
+    "edge": "left"
+   },
+   {
+    "id": "p1t_1",
+    "text": "QUE",
+    "w": 306.140625,
+    "h": 211,
+    "iw": 197.65625,
+    "ih": 91,
+    "x": -88.390625,
+    "y": 0,
+    "defocus": false,
+    "hero": false,
+    "impact": false,
+    "edge": "right"
+   },
+   {
+    "id": "p1t_2",
+    "text": "ME",
+    "w": 240.109375,
+    "h": 211,
+    "iw": 131.625,
+    "ih": 91,
+    "x": 110.2421875,
+    "y": 0,
+    "defocus": false,
+    "hero": false,
+    "impact": false,
+    "edge": "right"
+   },
+   {
+    "id": "p1t_3",
+    "text": "MOSTRES",
+    "w": 550.40625,
+    "h": 211,
+    "iw": 441.921875,
+    "ih": 91,
+    "x": 430.9921875,
+    "y": 0,
+    "defocus": false,
+    "hero": false,
+    "impact": false,
+    "edge": "right"
+   }
+  ]
+ },
+ "p1b": {
+  "words": [
+   {
+    "id": "p1b_0",
+    "text": "A",
+    "w": 239.625,
+    "h": 288,
+    "iw": 119.625,
+    "ih": 168,
+    "x": -526.28125,
+    "y": 0,
+    "defocus": true,
+    "hero": false,
+    "impact": true,
+    "edge": "left"
+   },
+   {
+    "id": "p1b_1",
+    "text": "TUA",
+    "w": 454.34375,
+    "h": 288,
+    "iw": 334.34375,
+    "ih": 168,
+    "x": -259.3046875,
+    "y": 0,
+    "defocus": false,
+    "hero": false,
+    "impact": true,
+    "edge": "right"
+   },
+   {
+    "id": "p1b_2",
+    "text": "GL\u00d3RIA",
+    "w": 758.28125,
+    "h": 288,
+    "iw": 638.28125,
+    "ih": 168,
+    "x": 266.9765625,
+    "y": 0,
+    "defocus": true,
+    "hero": true,
+    "impact": true,
+    "edge": "right"
+   }
+  ]
+ },
+ "p2t": {
+  "words": [
+   {
+    "id": "p2t_0",
+    "text": "ESSA",
+    "w": 351.15625,
+    "h": 211,
+    "iw": 242.671875,
+    "ih": 91,
+    "x": -365.796875,
+    "y": 0,
+    "defocus": false,
+    "hero": false,
+    "impact": false,
+    "edge": "left"
+   },
+   {
+    "id": "p2t_1",
+    "text": "FOI",
+    "w": 267.625,
+    "h": 211,
+    "iw": 159.140625,
+    "ih": 91,
+    "x": -130.9140625,
+    "y": 0,
+    "defocus": false,
+    "hero": false,
+    "impact": false,
+    "edge": "right"
+   },
+   {
+    "id": "p2t_2",
+    "text": "A",
+    "w": 173.9375,
+    "h": 211,
+    "iw": 65.453125,
+    "ih": 91,
+    "x": 15.375,
+    "y": 0,
+    "defocus": false,
+    "hero": false,
+    "impact": false,
+    "edge": "right"
+   },
+   {
+    "id": "p2t_3",
+    "text": "ORA\u00c7\u00c3O",
+    "w": 513.515625,
+    "h": 211,
+    "iw": 405.03125,
+    "ih": 91,
+    "x": 284.609375,
+    "y": 0,
+    "defocus": false,
+    "hero": false,
+    "impact": false,
+    "edge": "right"
+   }
+  ]
+ },
+ "p2b": {
+  "words": [
+   {
+    "id": "p2b_0",
+    "text": "DE",
+    "w": 350.015625,
+    "h": 288,
+    "iw": 230.015625,
+    "ih": 168,
+    "x": -343.7265625,
+    "y": 0,
+    "defocus": true,
+    "hero": false,
+    "impact": true,
+    "edge": "left"
+   },
+   {
+    "id": "p2b_1",
+    "text": "MOIS\u00c9S",
+    "w": 763.5,
+    "h": 288,
+    "iw": 643.5,
+    "ih": 168,
+    "x": 137,
+    "y": 0,
+    "defocus": true,
+    "hero": false,
+    "impact": true,
+    "edge": "right"
+   }
+  ]
+ },
+ "p3t": {
+  "words": [
+   {
+    "id": "p3t_0",
+    "text": "E",
+    "w": 163.421875,
+    "h": 211,
+    "iw": 54.9375,
+    "ih": 91,
+    "x": -452.0234375,
+    "y": 0,
+    "defocus": false,
+    "hero": false,
+    "impact": false,
+    "edge": "left"
+   },
+   {
+    "id": "p3t_1",
+    "text": "\u00c9",
+    "w": 163.421875,
+    "h": 211,
+    "iw": 54.9375,
+    "ih": 91,
+    "x": -363.0859375,
+    "y": 0,
+    "defocus": false,
+    "hero": false,
+    "impact": false,
+    "edge": "right"
+   },
+   {
+    "id": "p3t_2",
+    "text": "ESSA",
+    "w": 351.15625,
+    "h": 211,
+    "iw": 242.671875,
+    "ih": 91,
+    "x": -180.296875,
+    "y": 0,
+    "defocus": false,
+    "hero": false,
+    "impact": false,
+    "edge": "right"
+   },
+   {
+    "id": "p3t_3",
+    "text": "A",
+    "w": 173.9375,
+    "h": 211,
+    "iw": 65.453125,
+    "ih": 91,
+    "x": 7.75,
+    "y": 0,
+    "defocus": false,
+    "hero": false,
+    "impact": false,
+    "edge": "right"
+   },
+   {
+    "id": "p3t_4",
+    "text": "ORA\u00c7\u00c3O",
+    "w": 513.515625,
+    "h": 211,
+    "iw": 405.03125,
+    "ih": 91,
+    "x": 276.984375,
+    "y": 0,
+    "defocus": false,
+    "hero": false,
+    "impact": false,
+    "edge": "right"
+   }
+  ]
+ },
+ "p3b": {
+  "words": [
+   {
+    "id": "p3b_0",
+    "text": "QUE",
+    "w": 419.203125,
+    "h": 260,
+    "iw": 299.203125,
+    "ih": 140,
+    "x": -805.8828125,
+    "y": 0,
+    "defocus": true,
+    "hero": false,
+    "impact": true,
+    "edge": "left"
+   },
+   {
+    "id": "p3b_1",
+    "text": "VAMOS",
+    "w": 616.625,
+    "h": 260,
+    "iw": 496.625,
+    "ih": 140,
+    "x": -371.9921875,
+    "y": 0,
+    "defocus": false,
+    "hero": false,
+    "impact": true,
+    "edge": "right"
+   },
+   {
+    "id": "p3b_2",
+    "text": "FAZER",
+    "w": 570.546875,
+    "h": 260,
+    "iw": 450.546875,
+    "ih": 140,
+    "x": 137.5703125,
+    "y": 0,
+    "defocus": false,
+    "hero": false,
+    "impact": true,
+    "edge": "right"
+   },
+   {
+    "id": "p3b_3",
+    "text": "JUNTOS",
+    "w": 676.6875,
+    "h": 260,
+    "iw": 556.6875,
+    "ih": 140,
+    "x": 677.15625,
+    "y": 0,
+    "defocus": true,
+    "hero": false,
+    "impact": true,
+    "edge": "right"
+   }
+  ]
+ },
+ "tconf": {
+  "words": [
+   {
+    "id": "tconf_0",
+    "text": "CONFER\u00caNCIA",
+    "w": 388.203125,
+    "h": 172,
+    "iw": 268.203125,
+    "ih": 52,
+    "x": 0,
+    "y": 0,
+    "defocus": false,
+    "hero": false,
+    "impact": false,
+    "edge": "left"
+   }
+  ]
+ },
+ "t2026": {
+  "words": [
+   {
+    "id": "t2026_0",
+    "text": "2026",
+    "w": 195.625,
+    "h": 168,
+    "iw": 75.625,
+    "ih": 48,
+    "x": 0,
+    "y": 0,
+    "defocus": false,
+    "hero": false,
+    "impact": false,
+    "edge": "left"
+   }
+  ]
+ },
+ "tfome": {
+  "words": [
+   {
+    "id": "tfome_0",
+    "text": "FOME",
+    "w": 499.40625,
+    "h": 252,
+    "iw": 379.40625,
+    "ih": 132,
+    "x": -314.046875,
+    "y": 0,
+    "defocus": true,
+    "hero": false,
+    "impact": true,
+    "edge": "left"
+   },
+   {
+    "id": "tfome_1",
+    "text": "POR",
+    "w": 406.0625,
+    "h": 252,
+    "iw": 286.0625,
+    "ih": 132,
+    "x": 52.6640625,
+    "y": 0,
+    "defocus": false,
+    "hero": false,
+    "impact": true,
+    "edge": "right"
+   },
+   {
+    "id": "tfome_2",
+    "text": "SUA",
+    "w": 394.046875,
+    "h": 252,
+    "iw": 274.046875,
+    "ih": 132,
+    "x": 366.7109375,
+    "y": 0,
+    "defocus": true,
+    "hero": false,
+    "impact": true,
+    "edge": "right"
+   }
+  ]
+ }
+}

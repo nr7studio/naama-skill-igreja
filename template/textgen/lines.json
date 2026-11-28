@@ -1,0 +1,400 @@
+[
+ {
+  "id": "p1t",
+  "cls": "light",
+  "gap": 34,
+  "words": [
+   "ROGO-TE",
+   "QUE",
+   "ME",
+   "MOSTRES"
+  ]
+ },
+ {
+  "id": "p1b",
+  "cls": "b168",
+  "gap": 40,
+  "impact": true,
+  "hero": [
+   2
+  ],
+  "words": [
+   "A",
+   "TUA",
+   "GLÓRIA"
+  ],
+  "defocus": [
+   [
+    0,
+    0
+   ],
+   [
+    2,
+    5
+   ]
+  ]
+ },
+ {
+  "id": "p2t",
+  "cls": "light",
+  "gap": 34,
+  "words": [
+   "ESSA",
+   "FOI",
+   "A",
+   "ORAÇÃO"
+  ]
+ },
+ {
+  "id": "p2b",
+  "cls": "b168",
+  "gap": 44,
+  "impact": true,
+  "words": [
+   "DE",
+   "MOISÉS"
+  ],
+  "defocus": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    5
+   ]
+  ]
+ },
+ {
+  "id": "p3t",
+  "cls": "light",
+  "gap": 34,
+  "words": [
+   "E",
+   "É",
+   "ESSA",
+   "A",
+   "ORAÇÃO"
+  ]
+ },
+ {
+  "id": "p3b",
+  "cls": "b140",
+  "gap": 36,
+  "impact": true,
+  "words": [
+   "QUE",
+   "VAMOS",
+   "FAZER",
+   "JUNTOS"
+  ],
+  "defocus": [
+   [
+    0,
+    0
+   ],
+   [
+    3,
+    5
+   ]
+  ]
+ },
+ {
+  "id": "tconf",
+  "cls": "conf",
+  "gap": 0,
+  "words": [
+   "CONFERÊNCIA"
+  ]
+ },
+ {
+  "id": "t2026",
+  "cls": "y",
+  "gap": 0,
+  "words": [
+   "2026"
+  ]
+ },
+ {
+  "id": "tfome",
+  "cls": "b132",
+  "gap": 34,
+  "impact": true,
+  "words": [
+   "FOME",
+   "POR",
+   "SUA"
+  ],
+  "defocus": [
+   [
+    0,
+    0
+   ],
+   [
+    2,
+    2
+   ]
+  ]
+ },
+ {
+  "id": "b1t",
+  "cls": "light",
+  "gap": 34,
+  "words": [
+   "NA",
+   "VIDEIRA"
+  ]
+ },
+ {
+  "id": "b1b",
+  "cls": "b168",
+  "gap": 40,
+  "impact": true,
+  "words": [
+   "SEATTLE"
+  ]
+ },
+ {
+  "id": "b2t",
+  "cls": "light",
+  "gap": 34,
+  "words": [
+   "SEXTA-FEIRA",
+   "·",
+   "20H"
+  ]
+ },
+ {
+  "id": "b2b",
+  "cls": "b168",
+  "gap": 40,
+  "impact": true,
+  "words": [
+   "20",
+   "DE",
+   "NOVEMBRO"
+  ]
+ },
+ {
+  "id": "b3t",
+  "cls": "light",
+  "gap": 34,
+  "words": [
+   "DOMINGO",
+   "·",
+   "10H30"
+  ]
+ },
+ {
+  "id": "b3b",
+  "cls": "b168",
+  "gap": 40,
+  "impact": true,
+  "words": [
+   "22",
+   "DE",
+   "NOVEMBRO"
+  ]
+ },
+ {
+  "id": "b4t",
+  "cls": "light",
+  "gap": 34,
+  "words": [
+   "DOIS",
+   "ENCONTROS",
+   "DE",
+   "ADORAÇÃO,"
+  ]
+ },
+ {
+  "id": "b4b",
+  "cls": "b168",
+  "gap": 40,
+  "impact": true,
+  "words": [
+   "PALAVRA",
+   "E",
+   "ORAÇÃO"
+  ]
+ },
+ {
+  "id": "com",
+  "cls": "light",
+  "gap": 34,
+  "words": [
+   "COM"
+  ]
+ },
+ {
+  "id": "n1t",
+  "cls": "light",
+  "gap": 34,
+  "words": [
+   "FRED"
+  ]
+ },
+ {
+  "id": "n1b",
+  "cls": "b168",
+  "gap": 40,
+  "impact": true,
+  "words": [
+   "CABRAL"
+  ]
+ },
+ {
+  "id": "n2t",
+  "cls": "light",
+  "gap": 34,
+  "words": [
+   "JEFF"
+  ]
+ },
+ {
+  "id": "n2b",
+  "cls": "b168",
+  "gap": 40,
+  "impact": true,
+  "words": [
+   "MATTHEIS"
+  ]
+ },
+ {
+  "id": "n3t",
+  "cls": "light",
+  "gap": 34,
+  "words": [
+   "WANDERSON"
+  ]
+ },
+ {
+  "id": "n3b",
+  "cls": "b168",
+  "gap": 40,
+  "impact": true,
+  "words": [
+   "GODOI"
+  ]
+ },
+ {
+  "id": "n4t",
+  "cls": "light",
+  "gap": 34,
+  "words": [
+   "VINE"
+  ]
+ },
+ {
+  "id": "n4b",
+  "cls": "b168",
+  "gap": 40,
+  "impact": true,
+  "words": [
+   "MUSIC"
+  ]
+ },
+ {
+  "id": "ct",
+  "cls": "light",
+  "gap": 34,
+  "words": [
+   "MAIS",
+   "INFORMAÇÕES",
+   "EM"
+  ]
+ },
+ {
+  "id": "cb",
+  "cls": "b140",
+  "gap": 36,
+  "impact": true,
+  "words": [
+   "VIDEIRASEATTLE.COM"
+  ]
+ },
+ {
+  "id": "edate",
+  "cls": "date",
+  "gap": 26,
+  "words": [
+   "SEX.",
+   "20.11",
+   "•",
+   "20H",
+   "|",
+   "DOM.",
+   "22.11",
+   "•",
+   "10H30"
+  ]
+ },
+ {
+  "id": "n1a",
+  "cls": "b168",
+  "gap": 40,
+  "impact": true,
+  "words": [
+   "FRED"
+  ]
+ },
+ {
+  "id": "n1c",
+  "cls": "light",
+  "gap": 34,
+  "words": [
+   "CABRAL"
+  ]
+ },
+ {
+  "id": "n2a",
+  "cls": "b168",
+  "gap": 40,
+  "impact": true,
+  "words": [
+   "JEFF"
+  ]
+ },
+ {
+  "id": "n2c",
+  "cls": "light",
+  "gap": 34,
+  "words": [
+   "MATTHEIS"
+  ]
+ },
+ {
+  "id": "n3a",
+  "cls": "b168",
+  "gap": 40,
+  "impact": true,
+  "words": [
+   "WANDERSON"
+  ]
+ },
+ {
+  "id": "n3c",
+  "cls": "light",
+  "gap": 34,
+  "words": [
+   "GODOI"
+  ]
+ },
+ {
+  "id": "n4a",
+  "cls": "b168",
+  "gap": 40,
+  "impact": true,
+  "words": [
+   "VINE"
+  ]
+ },
+ {
+  "id": "n4c",
+  "cls": "light",
+  "gap": 34,
+  "words": [
+   "MUSIC"
+  ]
+ }
+]

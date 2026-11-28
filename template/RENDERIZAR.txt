@@ -1,0 +1,16 @@
+CHAMADA DE EVENTO DE IGREJA (Remotion 3D)
+
+1. Instale o Node.js 20 ou mais novo (nodejs.org) se ainda não tiver.
+2. Descompacte esta pasta, abra o terminal dentro dela e rode:
+
+   npm install
+
+3. Para renderizar o MP4 final (usa a placa de vídeo):
+
+   npx remotion render src/index.ts Intro out/Evento_16x9.mp4 --codec=h264 --crf=17 --gl=angle --concurrency=1 --timeout=180000
+
+   O arquivo sai em out/Evento_16x9.mp4 (1920x1080, 30fps, 67s, com trilha e whoosh).
+
+4. Para abrir o editor/preview do Remotion:
+
+   npx remotion studio src/index.ts
