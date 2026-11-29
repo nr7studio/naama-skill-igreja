@@ -37,6 +37,10 @@ Se a pasta `template/` existir ao lado deste arquivo, ela é o ponto de partida:
 5. **Música**: arquivo e BPM, se souber. Pergunte também onde pode cortar para caber na duração.
 6. **Duração e formatos**: 16:9 (1920x1080), 9:16 Reels (1080x1920) ou os dois.
 7. **Referência** de vídeo, se houver.
+8. **Quem é quem**: quais pessoas são pregadores e quais são cantores, e se cada grupo entra junto numa cena ou uma pessoa por cena.
+9. **Nome abaixo da foto**: confirmar a grafia de cada nome.
+10. **Fundo**: usar os vídeos da pasta de background ou criar um fundo animado.
+11. **Logo da igreja, cores e fonte**, se não vieram no flyer.
 
 Se faltar material, liste o que falta e espere. Não invente texto, data nem nome.
 
@@ -178,6 +182,8 @@ Whoosh em toda passagem (começando 33 frames antes, volume 0.3). A música é c
    Para o vertical, defina `document.body.dataset.format = "reels"` (1080x1920, aspect 9/16).
 2. A página `index.html` define `window.__ASSET_BASE__ = "assets/"`, carrega o `player.js` e lê as mídias de `assets/`.
 3. Publique a página e os assets como artifact e atualize o mesmo endereço a cada rodada de ajuste.
+   - Componentes de vídeo definidos fora do render (um componente inline remonta o vídeo a cada frame e o preview pisca).
+   - `numberOfSharedAudioTags={0}`, música num arquivo de áudio separado e mídias pré-carregadas como blob, em partes de até 20 MiB.
 4. Para conferir quadros sem o player, renderize stills:
    ```
    npx remotion still src/index.ts Intro out/f.png --frame=N --gl=swangle --browser-executable=/usr/bin/google-chrome
@@ -266,3 +272,70 @@ O que foi corrigido no vídeo original depois do feedback. Faça certo de saída
 - [ ] Nada encostando na borda (no 9:16: área segura do Reels)
 - [ ] Preletores centralizados, glow atrás, primeiro nome em destaque
 - [ ] Nenhum MP4 gerado sem aprovação
+
+---
+
+## 11. Formato curto: flyer animado de evento (até 30 s)
+
+Aprendido na aula "Conferência Fluir" (Lagoinha). Use quando o pedido for um flyer animado curto, só com música.
+
+### 11.1 Material que o aluno organiza em pastas
+- Música do vídeo.
+- Fotos recortadas (PNG) dos pregadores e dos cantores.
+- Referências de background (os fundos que aparecem atrás do flyer).
+- Referências visuais de layout de flyers.
+- Um vídeo curto (3 a 5 s) de cada pregador e cantor, para o overlay de fundo da cena dele.
+
+### 11.2 Fluxo
+1. O aluno estrutura o pedido com a skill `criar-motion`, que monta o prompt.
+2. Ele cola o prompt nesta skill e pede: "gere primeiro o storyboard".
+3. Storyboard = artes estáticas de cada cena, mais a duração de cada cena e uma prévia da trilha já cortada. Espere a aprovação e aplique os ajustes só nas cenas citadas.
+4. Só depois, a animação, com preview no player.
+
+### 11.3 Ordem padrão das cenas
+1. Nome do evento: a palavra principal grande e em destaque, "Conferência" menor.
+2. Datas e horários.
+3. Pregadores juntos.
+4. Cantores juntos.
+5. Cena final com todos e as informações do evento.
+
+### 11.4 Música
+- Duração de 20 a 30 s (24 s funcionou bem).
+- Cortes no compasso.
+- Trecho mais calmo no nome do evento.
+- Pico mais alto da música na entrada dos pregadores e cantores.
+- Fechar com o encerramento natural da música.
+
+### 11.5 Tempo de leitura
+- Cada cena com 3 a 4 s.
+- Uma ou duas palavras: cerca de 1 a 2 s na tela.
+- Quatro ou cinco palavras: de 3 a 5 s, no máximo. Mais que isso cansa e a pessoa ignora.
+
+### 11.6 Acertos de layout (fazer certo já no storyboard)
+- Texto com respiro até a borda do vídeo.
+- Nome perto da pessoa, nunca colado na borda. A fonte dos nomes pode ser menor.
+- Fotos das pessoas grandes, com destaque.
+- Base dos PNGs com máscara esfumada, sem recorte duro.
+- Luz e cor das pessoas graduadas na cor do vídeo de fundo.
+- Na cena final, pregadores maiores e em destaque, cantores menores e mais juntos um do outro.
+- Espelhar a pessoa quando preciso, para ela olhar para o centro ou para o outro preletor.
+- Um preletor nunca fica escondido atrás do outro.
+
+### 11.7 Animação
+- Camadas 2D flat em perspectiva 3D, descoladas uma da outra. Nada de extrusão.
+- A câmera avança. Na troca de cena, faz antecipação e uma aceleração rápida atravessando o texto, o background e a névoa. Ao chegar na cena nova, desacelera e o texto novo surge.
+- Os textos entram de forma elegante.
+- As pessoas entram pela lateral, uma de cada vez, com intervalo de 4 a 5 frames. O nome só aparece depois que a pessoa entrou.
+- Partículas para reforçar a profundidade.
+- Overlay de luzes nas cores do flyer, em movimento no fundo.
+- A cada chegada de cena, o vídeo de fundo entra com fade, no ritmo da música.
+- Na cena final, pessoas e textos entram escalonados (4 a 5 frames entre um e outro) até formar a cena.
+- Depois de entrar, cada pessoa continua deslizando bem devagar na direção em que entrou. Nada fica 100% parado, mas nada gira e nada orbita de forma exagerada.
+
+### 11.8 Erros vistos no preview e como evitar
+| Sintoma | Como evitar |
+|---|---|
+| Texto tremendo | nenhum tremor ou shake nas camadas de texto; posição e escala do texto sem ruído por frame; texturas de texto com mipmap e filtro linear; conferir 3 stills seguidos antes de publicar |
+| Base do PNG com recorte duro | máscara em degradê mais longa na parte de baixo da pessoa |
+| Pregador sumindo atrás do outro na cena final | separar em x e conferir a sobreposição no último frame |
+
