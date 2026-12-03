@@ -17,7 +17,7 @@ Se a pasta `template/` existir ao lado deste arquivo, ela é o ponto de partida:
 - **Nunca gerar MP4 antes da aprovação.** A aprovação é sempre pelo preview no Remotion Player, publicado como página.
 - **O render final roda no PC do aluno**, porque com placa de vídeo leva minutos. Na nuvem, com WebGL por software, leva horas.
 - **O que foi aprovado fica travado.** Ajuste só o que foi pedido, sem "melhorar" outras partes.
-- Movimentos sempre com aceleração e desaceleração (bezier), nunca linear. Nada parado e duro na tela: o texto faz tracking lento e a câmera continua avançando.
+- Movimentos sempre com aceleração e desaceleração (bezier), nunca linear. Nada parado e duro na tela: o texto faz tracking lento e a câmera continua avançando. Se a duração de uma cena mudar depois que a curva já estiver calibrada, recalcule a velocidade na mesma proporção (`nova_vel = vel_antiga / razão`) — só trocar o fps não resolve, a curva perde a forma.
 - Sem travessão (—) nos textos do vídeo.
 
 ---
